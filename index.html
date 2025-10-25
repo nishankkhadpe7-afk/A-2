@@ -3,50 +3,47 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Speed Typer</title>
+    <title>SPECO</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body id="body">  
-<div class="app-container">
+<body>
 
-        <header>
-            <h1>Speed Typer</h1>
-            <div class="stats">
-                <div>Timer: <span id="timer-display">30</span>s</div>
-                <div>Score: <span id="score">0</span> WPM</div> 
-            </div>
-        </header>
+    <header>
+        <div class="site-title"><i><b>SpeCo</b></i></div>
+        <div class="score-display">
+            <div>WPM: <span id="wpm">0</span></div>
+            <div>Accuracy: <span id="accuracy">0%</span></div>
+        </div>
+    </header>
 
-        <main>
-            <div class="time-selector">
-                <button class="time-btn" data-time="15">15s</button>
-                <button class="time-btn active" data-time="30">30s</button>
-                <button class="time-btn" data-time="60">60s</button>
-            </div>
+    <main>
+        <div id="loading-indicator">Loading words...</div>
+        <div id="text-display" tabindex="0"></div>
+        <label>
+        <input type="text" id="text-input" disabled autofocus>
+        
+        <div id="results" class="hidden">
+            <h3>Final Results</h3>
+            <p>WPM: <span id="final-wpm">0</span></p>
+            <p>Accuracy: <span id="final-accuracy">0%</span></p>
+            <p>Mistakes: <span id="final-mistakes">0</span></p>
+        </div>
+    </main>
 
-            <div id="results-container" class="ui-panel" style="display: none;">
-                <h2>Test Complete!</h2>
-                <div class="result-stats">
-                    <div>WPM: <span id="results-wpm">0</span></div>
-                    <div>Accuracy: <span id="results-acc">0</span>%</div>
-                    <div>Mistakes: <span id="results-mistakes">0</span></div>
-                </div>
-            </div>
+    <footer>
+        <div class="timer-controls">
+            <button class="time-select-btn selected" data-time="15">15s</button>
+            <button class="time-select-btn" data-time="30">30s</button>
+            <button class="time-select-btn" data-time="60">60s</button>
+            <div id="timer-display">Time: 15s</div>
+        </div>
+        <div class="buttons">
+        <button id="start-button">Start Test</button>
+        <button id="restart-button" disabled>Restart</button>
+        </div>
+    </footer>
 
-            <div id="word-container" class="ui-panel">
-                <span class="loading-message">Loading words...</span>
-            </div>
-            
-            <input type="text" id="typing-input" placeholder="Start typing here.." 
-                autofocus autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
-        </main>
+    <script src="script.js"></script>
 
-        <footer>
-            <button id="restart-btn">Restart</button>
-        </footer>
-
-    </div>
-
-    <script src="script.js" defer></script>
 </body>
 </html>
