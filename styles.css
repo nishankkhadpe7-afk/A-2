@@ -2,7 +2,7 @@
     --bg-color-overlay: rgba(0, 0, 0, 0.7); 
     --primary-text: #e0e6eb;                
     --secondary-text: #a0a8b4;              
-    --accent-color: #4E7AC7; /* CHANGED: "Normal Navy Blue" */
+    --accent-color: #4E7AC7;
     --panel-bg: rgba(22, 27, 34, 0.85);     
     --input-bg: rgba(1, 4, 9, 0.9);         
     --border-color: #4a5464;                
@@ -102,9 +102,9 @@ header h1 {
 
 .time-btn.active {
     background-color: var(--accent-color);
-    color: var(--primary-text); /* CHANGED: White text on blue */
+    color: var(--primary-text); 
     border-color: var(--accent-color);
-    box-shadow: none; /* CHANGED: Removed glow */
+    box-shadow: none; 
 }
 
 .time-btn:disabled {
@@ -127,7 +127,6 @@ main {
 }
 
 #word-container {
-    /* CHANGED: Modern monospace font stack */
     font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
     font-size: 1.5rem;
     line-height: 2.2;
@@ -169,7 +168,6 @@ main {
     width: 100%;
     padding: 15px;
     font-size: 1.5rem;
-    /* CHANGED: Modern monospace font stack */
     font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, Courier, monospace;
     background-color: var(--input-bg);
     border: 1px solid var(--border-color);
@@ -182,7 +180,6 @@ main {
 
 #typing-input:focus {
     border-color: var(--accent-color);
-    /* CHANGED: Updated shadow to new blue, less glow */
     box-shadow: 0 0 0 3px rgba(78, 122, 199, 0.4); 
 }
 
@@ -205,16 +202,16 @@ footer {
     font-family: inherit;
     font-weight: 600;
     background-color: var(--accent-color);
-    color: var(--primary-text); /* CHANGED: White text on blue */
+    color: var(--primary-text); 
     border: 1px solid var(--accent-color);
     border-radius: 6px;
     cursor: pointer;
     transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
-    box-shadow: none; /* CHANGED: Removed glow */
+    box-shadow: none; 
 }
 
 #restart-btn:hover {
-    background-color: #3e62a2; /* CHANGED: Darker navy blue for hover */
+    background-color: #3e62a2;
     border-color: #3e62a2;
     box-shadow: none;
 }
