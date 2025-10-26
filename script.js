@@ -1,9 +1,9 @@
 const API_URL = 'https://random-word-api.herokuapp.com/word?number=100';
 const FALLBACK_QUOTES = [
-    "The only way to do great work is to love what you do",
-    "Simplicity is the ultimate sophistication",
+    "Hello Working is a job of waterfall and greenary.",
+    "Code is something which makes me throw up even when i am not full",
     "Code is like humor when you have to explain it it’s bad",
-    "Practice makes perfect in every field of expertise"
+    "Practice makes perfect in every field of life"
 ];
 
 const textDisplay = document.getElementById('text-display');
@@ -237,3 +237,6 @@ timeSelectBtns.forEach(btn => {
 
 setGameTime(15);
 fetchWords();
+
+document.body.style.overflowX = 'hidden';
+document.body.style.overflowY = 'hidden';
